@@ -1,5 +1,5 @@
-# Hey, I'm Sanket
-
-Software engineer based in Nagpur, India.
-
-[Website](https://sanketpatrikar.github.io) · [Writing](https://sanketpatrikar.github.io/posts) · [LinkedIn](https://linkedin.com/in/sanketpatrikar) · [Email](mailto:sanketspatrikar@gmail.com)
+check out my website at -> [sanketpatrikar.github.io](https://sanketpatrikar.github.io)
+or read what i've written-> [writing](https://sanketpatrikar.github.io/posts)
+or check out my twitter (recommended) -> [twitter](https://x.com/PatrikarSanket)
+or connect w/ me on [linkedIn](https://linkedin.com/in/sanketpatrikar)
+or email me @ [sanketspatrikar@gmail.com](mailto:sanketspatrikar@gmail.com)
